@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="120" viewBox="0 0 860 120" role="img" aria-label="Study Shelf — ACADEMIC NOTES LIBRARY &amp; STUDY WORKSPACE">
+  <rect x="1" y="1" width="858" height="118" rx="14" fill="#FAF8F4" stroke="#E3DDD0" stroke-width="1.25"/>
+  <rect x="20" y="20" width="4" height="80" rx="2" fill="#B68535"/>
+
+  <text x="38" y="36" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6" fill="#B68535">01  ·  ACADEMIC NOTES LIBRARY &amp; STUDY WORKSPACE</text>
+  <text x="38" y="70" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#18181B">Study Shelf</text>
+  <rect x="38" y="84" width="146" height="20" rx="10" fill="#FBF3E2" stroke="#B68535" stroke-width="0.8" opacity="0.95"/>
+  <text x="111" y="98" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" fill="#B68535">LIVE ON VERCEL</text>
+
+  
+  <rect x="722" y="18" width="118" height="84" rx="11" fill="#FFFFFF" stroke="#E3DDD0" stroke-width="1"/>
+  <!-- Back archival card -->
+  <rect x="744" y="31" width="54" height="58" rx="6" fill="#E8F2ED" stroke="#4B856A" stroke-width="1.4" transform="rotate(-6 771 60)"/>
+  <!-- Front archival card -->
+  <rect x="762" y="31" width="56" height="58" rx="6" fill="#FBF3E2" stroke="#B68535" stroke-width="1.6"/>
+  <line x1="772" y1="47" x2="806" y2="47" stroke="#B68535" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="772" y1="57" x2="798" y2="57" stroke="#8A847A" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="772" y1="67" x2="804" y2="67" stroke="#8A847A" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="772" y="81" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#B68535">01</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-label="Supratik — Web apps and Android tools">
+  <defs>
+    <pattern id="grid-dark" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#26262E"/>
+    </pattern>
+    <clipPath id="card-clip-dark">
+      <rect x="1" y="1" width="858" height="218" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="218" rx="18" fill="#0A0A0B"/>
+  <rect x="1" y="1" width="858" height="218" rx="18" fill="url(#grid-dark)" opacity="0.65" clip-path="url(#card-clip-dark)"/>
+  <rect x="1" y="1" width="858" height="218" rx="18" fill="none" stroke="#24242A" stroke-width="1.5"/>
+
+  <!-- Left Editorial Column -->
+  <circle cx="44" cy="42" r="4.5" fill="#81B29A"/>
+  <text x="58" y="46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.8" fill="#A39E94">SUPRATIK  ·  @SUPRATIK26</text>
+
+  <text x="40" y="96" font-family="Georgia, 'Times New Roman', serif" font-size="33" font-weight="700" fill="#F4F1EA">Quiet, purposeful software.</text>
+  <text x="40" y="135" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#E07A5F">Web apps &amp; Android tools.</text>
+
+  <line x1="40" y1="158" x2="210" y2="158" stroke="#32323A" stroke-width="1"/>
+  <text x="40" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#A39E94">TypeScript · Kotlin · Rust  —  Product-minded engineering</text>
+
+  <!-- Right Triad Panel -->
+  <rect x="596" y="24" width="234" height="172" rx="14" fill="#121215" stroke="#24242A" stroke-width="1.25"/>
+
+  <!-- Row 1: Study Shelf -->
+  <rect x="610" y="38" width="206" height="42" rx="9" fill="#18181C" stroke="#24242A" stroke-width="1"/>
+  <circle cx="628" cy="59" r="5" fill="#DFC59B"/>
+  <text x="642" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F1EA">Study Shelf</text>
+  <text x="798" y="63" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#DFC59B">WEB</text>
+
+  <!-- Row 2: PocketPDF -->
+  <rect x="610" y="89" width="206" height="42" rx="9" fill="#18181C" stroke="#24242A" stroke-width="1"/>
+  <rect x="623" y="104" width="10" height="12" rx="2" fill="#E07A5F"/>
+  <text x="642" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F1EA">PocketPDF</text>
+  <text x="798" y="114" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#E07A5F">KOTLIN</text>
+
+  <!-- Row 3: Stride -->
+  <rect x="610" y="140" width="206" height="42" rx="9" fill="#18181C" stroke="#24242A" stroke-width="1"/>
+  <circle cx="628" cy="161" r="5.5" fill="none" stroke="#81B29A" stroke-width="2.2"/>
+  <text x="642" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F1EA">Stride</text>
+  <text x="798" y="165" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#81B29A">ANDROID</text>
+</svg>
